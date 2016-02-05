@@ -25,11 +25,13 @@ Le projet suit peu ou prou toutes les pratiques de développement actuelles. Cha
 ### Convention de codage
 Bien qu'il y ai du code historique, nous cherchons autant que possible à suivre la [PSR-2](http://www.php-fig.org/psr/psr-2/). En quelques mots et pour vous éviter de manger la totalité du guide, il s'agit d'avoir : 
 * 4 espaces pour les indentations, pas de tabs
-* l'accolade `{` sur la même ligne pour les structures de contrôle (`for`, `while`, `if`, etc.)
-* l'accolade sur la ligne suivante pour les méthodes / fonctions / closures
+* l'accolade `{` sur la même ligne pour les closures et les structures de contrôle (`for`, `while`, `if`, etc.)
+* l'accolade sur la ligne suivante pour les méthodes / fonctions
 * pas de `?>` en fin de fichier
 * les attributs, variables, méthodes et fonctions sont en `camelCase`
-* les classes et de fichiers sont en `StudlyCaps`
+* les classes et fichiers sont en `StudlyCaps`
+* accolades obligatoires pour les structures de contrôle **même** si elles sont optionnelles
+* IDE en UTF-8
 
 ### Roadmap
 Vous trouverez un ticket en guise de roadmap [ici](https://github.com/wouldsmina/Libertempo/issues/103). Il a pour but de centraliser tous les projets à long terme de libertempo. Si vous souhaitez vous informer du futur de libertempo ou aider mais ne savez pas par où commencer, ce ticket est fait pour vous.
